@@ -1,0 +1,1 @@
+import React from 'react';import MoviePage from './MoviePage';export default ()=> <MoviePage/>;
